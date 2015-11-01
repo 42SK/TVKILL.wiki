@@ -25,7 +25,7 @@ private static Brand my_brand = new Brand(
         }
 );
 ```
-Now that we have created our brand. We can now add patterns to it as explained in the "Adding patterns to an existing brand" section.
+Now that we have created our brand, we can add patterns to it as explained in the "Adding patterns to an existing brand" section.
 ###2. Adding the new Brand to the *allBrands* array
 Once we have decelerated our Brand, we must add it to the Array that contains all brands known to the application.  
 You should find this *allBrands* array right after the last brand deceleration:
@@ -56,13 +56,13 @@ private static Brand random_brand = new Brand(
 ```
 Now you can simply append a new Pattern object to the Pattern array in the brands deceleration.  
 The constructor of the Pattern class requires two parameters:  
-1. The patterns frequency in Hertz   
+1. The pattern's frequency in Hertz   
 2. The alternating on/off pattern in periods of the carrier frequency  
-So your patterns is *1,99,554,22,22* and your frequency is *40000Hz*, your patterns deceleration should look like this:
+So your if patterns is *1,99,554,22,22* and your frequency *40000Hz*, your patterns deceleration should look like this:
 ```java
 new Pattern(40000, new int[]{1,99,554,22,22})
 ```
-So let's add this pattern to the existing remote:
+Let's add this pattern to the existing remote:
 ```java
 private static Brand random_brand = new Brand(
         "Random Brand",
@@ -79,4 +79,4 @@ private static Brand random_brand = new Brand(
 You should always add a comment that states the source of your pattern in order to avoid duplicates.
 > Note: The patterns at the beginning of the array in the brands declaration have a higher priority than the ones at the end. Patterns that only work on a few TVs should therefore be placed further back.
 #Testing and Contributing
-Once you have added your pattern to **TV KILL** you can compile the application an test it on your Android device. If your new pattern works, we'd appreciate it if you would send us a pull request so that we can add your changes to the **TV KILL** repository.
+Once you have added your pattern to **TV KILL** you can compile the application an test it on your Android device. If your new patterns work, we'd appreciate it if you would send us a pull request so that we can add your changes to the **TV KILL** repository.
