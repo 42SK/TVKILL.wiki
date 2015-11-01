@@ -8,7 +8,7 @@ This class also contains a lot of methods and objects that we don't have to worr
 #Adding a new Brand
 If the brand of the TV you found is not listed in the "brands"-tab, the best way of adding its pattern is to create a new private static Brand object in the applications Brand.java class.
 
-> Note: Just because a TV is not listed in the "brands"-tab does not necessarily mean that it does not respond to any of the patterns. For example, the brand "LOEWE" is not listed, but TVs of this brand do turn off when you use the universal mode, since they also respond to patterns from other brands.
+> Note: Just because a TV is not listed in the "brands"-tab does not necessarily mean that it does not respond to any of the patterns. For example, the brand "LOEWE" is not listed, but TVs from this brand do turn off when you use the universal mode, since they also respond to patterns from other brands.
 
 ###1. Adding a new Brand object
 Scroll down to the deceleration of the last Brand. You can add your new Brand here.  
