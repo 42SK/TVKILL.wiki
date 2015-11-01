@@ -78,5 +78,6 @@ private static Brand random_brand = new Brand(
 ```
 You should always add a comment that states the source of your pattern in order to avoid duplicates.
 > Note: The patterns at the beginning of the array in the brands declaration have a higher priority than the ones at the end. Patterns that only work on a few TVs should therefore be placed further back.
+
 #Testing and Contributing
 Once you have added your pattern to **TV KILL** you can compile the application an test it on your Android device. If your new patterns work, we'd appreciate it if you would send us a pull request so that we can add your changes to the **TV KILL** repository.
