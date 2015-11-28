@@ -1,7 +1,7 @@
 You might happen to find a TV that does not respond to the patterns that **TV KILL** sends.  
 If you can determine the off-pattern and the IR frequency of a TV that isn't supported yet (the pattern should be expressed in periods of the carrier frequency), you can easily add them to **TV KILL**.
 
-##Importing the Project and opening the Brand.java class
+##Importing the Project and opening the BrandContainer.java class
 The first thing you'll have to do in order to add patterns to the application is to clone and import the **TV KILL** project into an IDE of your choice (preferably Android Studio). Once you've done that, you'll have to open and edit the BrandContainer.java class.
 
 #Adding a new Brand
