@@ -2,11 +2,10 @@ You might happen to find a TV that does not respond to the patterns that **TV KI
 If you can determine the off-pattern and the IR frequency of a TV that isn't supported yet (the pattern should be expressed in periods of the carrier frequency), you can easily add them to **TV KILL**.
 
 ##Importing the Project and opening the Brand.java class
-The first thing you'll have to do in order to add patterns to the application is to clone and import the **TV KILL** project into an IDE of your choice (preferably Android Studio). Once you've done that, you'll have to open and edit the Brand.java class.  
-This class also contains a lot of methods and objects that we don't have to worry about when we want to add a new pattern, so just try to find the section where all the brands are decelerated. 
+The first thing you'll have to do in order to add patterns to the application is to clone and import the **TV KILL** project into an IDE of your choice (preferably Android Studio). Once you've done that, you'll have to open and edit the BrandContainer.java class.
 
 #Adding a new Brand
-If the brand of the TV you found is not listed in the "brands"-tab, the best way of adding its pattern is to create a new private static Brand object in the applications Brand.java class.
+If the brand of the TV you found is not listed in the "brands"-tab, the best way of adding its pattern is to create a new private static Brand object in the applications BrandContainer.java class.
 
 > Note: Just because a TV is not listed in the "brands"-tab does not necessarily mean that it does not respond to any of the patterns. For example, the brand "LOEWE" is not listed, but TVs from this brand do turn off when you use the universal mode, since they also respond to patterns from other brands.
 
@@ -41,7 +40,7 @@ private static Brand[] allBrands = {samsung,sony,lg,panasonic,philips,nec,sharp,
 Congratulations! You Brand will now automatically be added to the "brands"-tab and its patterns will be transmitted in the universal and the repetitive mode.
 #Adding patterns to an existing brand
 If you find a TV form a brand that is already listed in the "brands"-tab, it would be best if you simply add your patterns to the existing brand.  
-Go to the Brand.java class and look for the deceleration of the brand you want to add patterns to.  
+Go to the BrandContainer.java class and look for the deceleration of the brand you want to add patterns to.  
 It should look similar to this:
 ```java
 private static Brand random_brand = new Brand(
